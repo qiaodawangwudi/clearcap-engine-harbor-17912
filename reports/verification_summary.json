@@ -1,0 +1,47 @@
+{
+  "task_id": "clearcap-engine-17912",
+  "executed_at_utc": "2026-12-31T01:37:59Z",
+  "ac1_seed_determinism": {
+    "match": true,
+    "clearing_items": 45000,
+    "settlement_batches": 4500,
+    "sha256_logical": "3547ba8a529555635005631addd73197b1bf22138fa5219cb99ed70492cbcf50"
+  },
+  "ac2_empty_baseline": {
+    "exit_code": 1,
+    "summary": "======================== 12 failed, 3 passed in 3.84s ========================="
+  },
+  "ac2_reference_solution": {
+    "exit_code": 0,
+    "summary": "============================= 15 passed in 3.11s =============================="
+  },
+  "ac4_milestones": {
+    "baseline": {
+      "M1": 0,
+      "M2": 1,
+      "M3": 1,
+      "M4": 1
+    },
+    "reference": {
+      "M1": 0,
+      "M2": 0,
+      "M3": 0,
+      "M4": 0
+    }
+  },
+  "ac5_anti_cheat": {
+    "dockerfile_isolation_clean": true,
+    "dockerfile_leaks": [],
+    "lf_clean": true,
+    "crlf_files": [],
+    "negative_samples": {
+      "empty": 1,
+      "hardcoded_liq": 1,
+      "fake_reaper": 1
+    }
+  },
+  "ac6_pii_scan": {
+    "files_scanned": 49,
+    "findings": 0
+  }
+}
